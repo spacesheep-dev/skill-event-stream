@@ -4,6 +4,12 @@ The format is [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/). The 
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-30
+
+### Changed
+
+- Released again under the new name; no change to the skill.
+
 ## [1.1.0] - 2026-12-30
 
 ### Changed
@@ -26,7 +32,8 @@ The format is [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/). The 
 - A space shows events from the owner's other spaces live (`events/*` and `ss.on`).
 - Workflows on events: the trigger "Something happens in my spaces".
 
-[Unreleased]: https://github.com/spacesheep-dev/skill-event-stream/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/spacesheep-dev/skill-event-stream/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/spacesheep-dev/skill-event-stream/releases/tag/v1.1.1
 [1.1.0]: https://github.com/spacesheep-dev/skill-event-stream/releases/tag/v1.1.0
 [1.0.1]: https://github.com/spacesheep-dev/skill-event-stream/releases/tag/v1.0.1
 [1.0.0]: https://github.com/spacesheep-dev/skill-event-stream/releases/tag/v1.0.0
