@@ -1,0 +1,17 @@
+# Changelog
+
+The format is [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/). The release workflow uses a version's section as the release's notes.
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-30
+
+### Added
+
+- The first version: a button on a space wakes a coding session (`talk_listen` with `events`).
+- Agents and machines send events (`create_event`, `POST /api/events`) and read them (`list_events`, `/api/events`).
+- A space shows events from the owner's other spaces live (`events/*` and `ss.on`).
+- Workflows on events: the trigger "Something happens in my spaces".
+
+[Unreleased]: https://github.com/spacesheep-dev/skill-events/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/spacesheep-dev/skill-events/releases/tag/v1.0.0
