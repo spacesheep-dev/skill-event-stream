@@ -1,6 +1,6 @@
-# Events
+# Event stream
 
-Spacesheep's official skill for events, in the [Agent Skills](https://agentskills.io/specification) format. The skill is the folder `events/`. Everything else here is the repo's own, and never enters a version.
+Spacesheep's official skill for the event stream, in the [Agent Skills](https://agentskills.io/specification) format. The skill is the folder `event-stream/`. Everything else here is the repo's own, and never enters a version.
 
 An event is a small named message, like `vote` with `{"pick": "b"}`. With this skill your agent connects spaces and agents through them:
 
@@ -12,23 +12,23 @@ An event is a small named message, like `vote` with `{"pick": "b"}`. With this s
 ## Use it
 
 ```bash
-npx -y spacesheep@latest skills get @spacesheep/events -o ~/events-skill
+npx -y spacesheep@latest skills get @spacesheep/event-stream -o ~/event-stream-skill
 ```
 
-Or ask your agent, connected to Spacesheep's MCP, to read the skill `@spacesheep/events`.
+Or ask your agent, connected to Spacesheep's MCP, to read the skill `@spacesheep/event-stream`.
 
 ## What's in it
 
 | Path | What it is |
 |---|---|
-| `events/SKILL.md` | What the agent reads: who sends events, who hears them, and how |
-| `events/spacesheep.yaml` | The skill's title, emoji and tags on Spacesheep |
+| `event-stream/SKILL.md` | What the agent reads: who sends events, who hears them, and how |
+| `event-stream/spacesheep.yaml` | The skill's title, emoji and tags on Spacesheep |
 
 ## Release a version
 
-The skill folder lives in Spacesheep's main repo (`tools/events/skill/events/`), so change it there first.
+The skill folder lives in Spacesheep's main repo (`tools/event-stream/skill/event-stream/`), so change it there first.
 
-1. Copy that folder over `events/` here, then run `npx -y spacesheep@latest skills lint`.
+1. Copy that folder over `event-stream/` here, then run `npx -y spacesheep@latest skills lint`.
 2. Add the version's section to `CHANGELOG.md`, with at most 6 bullets.
 3. Tag it (`git tag v1.1.0`) and push the tag. `release.yml` checks the skill and makes the release.
 
