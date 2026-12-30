@@ -4,6 +4,12 @@ The format is [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/). The 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-30
+
+### Added
+
+- An example space on the skill's page: press a button, your coding agent does the job and reports back.
+
 ## [1.0.0] - 2026-12-30
 
 ### Added
@@ -13,5 +19,6 @@ The format is [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/). The 
 - A space shows events from the owner's other spaces live (`events/*` and `ss.on`).
 - Workflows on events: the trigger "Something happens in my spaces".
 
-[Unreleased]: https://github.com/spacesheep-dev/skill-events/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/spacesheep-dev/skill-events/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/spacesheep-dev/skill-events/releases/tag/v1.0.1
 [1.0.0]: https://github.com/spacesheep-dev/skill-events/releases/tag/v1.0.0
